@@ -1,0 +1,23 @@
+{
+	"schemaVersion": 1,
+	"id": "emeraldshop",
+	"version": "${version}",
+	"name": "Emerald Shop Mod",
+	"description": "Server-side Fabric mod for Minecraft 26.3 adding an Emerald currency shop containing every survival-obtainable item in the game.",
+	"authors": [
+		"EmeraldShop"
+	],
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.emeraldshop.EmeraldShopMod"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
